@@ -1,6 +1,5 @@
 #### For quickly getting started, please see the [[Quick start guide|1. Quick start guide]]
 <br>
-
 #### For getting familiar with some examples, please see the following sections:
 [[Prompt chain engineering|2. Prompt chain engineering]] <br>
 [[Prompted code generation|4. Prompted code generation]] <br>
@@ -9,6 +8,5 @@
 
 #### For information on the API documentation, please see the [[API documentation|5. API documentation]] 
 <br>
-
 #### If you any questions or want to contribute, we welcome you to join our Discord server: <br>
 https://discord.gg/QpquRMDq
