@@ -2,9 +2,9 @@
 
 #### For getting familiar with some examples, please see the following sections: <br>
 [[Prompt chain engineering|2. Prompt chain engineering]] <br>
-[[Prompted code generation|4. Prompted code generation]] <br>
-[[Fine tuning LLM|3. Fine tuning your LLM]] <br>
 [[Generative model evaluation|5. Generative model evaluation]]
+[[Fine tuning LLM|3. Fine tuning your LLM]] <br>
+[[Prompted code generation|4. Prompted code generation]] <br>
 <br>
 
 #### For information on the API documentation, please see the [[API documentation|0. API documentation]] 
