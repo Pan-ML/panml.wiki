@@ -2,7 +2,7 @@
 
 #### For getting familiar with some examples, please see the following sections: <br>
 [[ -> Prompt chain engineering|2. Prompt chain engineering]] <br>
-[[ -> Generative model evaluation|5. Generative model evaluation]] <br>
+[[ -> Generative model analysis|5. Generative model analysis]] <br>
 [[ -> Fine tuning LLM|3. Fine tuning your LLM]] <br>
 [[ -> Prompted code generation|4. Prompted code generation]] <br>
 
