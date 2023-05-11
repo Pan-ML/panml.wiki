@@ -4,8 +4,8 @@
 [[ -> Prompt chain engineering|2. Prompt chain engineering]] <br>
 [[ -> Generative model analysis|5. Generative model analysis]] <br>
 [[ -> Fine tuning LLM|3. Fine tuning your LLM]] <br>
-[[ -> Prompted code generation|4. Prompted code generation]] <br>
 [[ -> Building a LLM application|6. Building a LLM application]] <br>
+[[ -> Prompted code generation|4. Prompted code generation]] <br>
 
 #### For information on the API documentation, please see the [[API documentation|0. API documentation]] 
 
