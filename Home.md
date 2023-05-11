@@ -1,5 +1,3 @@
-### Welcome to the wiki of the Pan-ML!
-
 #### For quickly getting started, please refer to: <br>
 [[Quick start guide|1. Quick start guide]] <br>
 
