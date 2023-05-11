@@ -7,7 +7,7 @@
 [[Fine tuning LLM|3. Fine tuning your LLM]] <br>
 
 #### For information on the API documentation, please see:
-[[API documentation|5. API documentation]]
+[[API documentation|5. API documentation]] <br>
 
 #### If you any questions or want to contribute, we welcome you to join our Discord server: <br>
 https://discord.gg/QpquRMDq
