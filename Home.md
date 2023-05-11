@@ -8,4 +8,4 @@
 
 #### For information on the API documentation, please see the [[API documentation|5. API documentation]] 
 <br>
-#### If you any questions or want to contribute, we welcome you to join our [Discord server](https://discord.gg/QpquRMDq)
+#### If you any questions or want to contribute, we welcome you to join our Discord server: https://discord.gg/QpquRMDq
