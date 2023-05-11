@@ -1,10 +1,10 @@
 #### For quickly getting started, please see the [[Quick start guide|1. Quick start guide]]
 
 #### For getting familiar with some examples, please see the following sections: <br>
-[[ - Prompt chain engineering|2. Prompt chain engineering]] <br>
-[[ - Generative model evaluation|5. Generative model evaluation]] <br>
-[[ - Fine tuning LLM|3. Fine tuning your LLM]] <br>
-[[ - Prompted code generation|4. Prompted code generation]] <br>
+[[ -> Prompt chain engineering|2. Prompt chain engineering]] <br>
+[[ -> Generative model evaluation|5. Generative model evaluation]] <br>
+[[ -> Fine tuning LLM|3. Fine tuning your LLM]] <br>
+[[ -> Prompted code generation|4. Prompted code generation]] <br>
 
 #### For information on the API documentation, please see the [[API documentation|0. API documentation]] 
 
