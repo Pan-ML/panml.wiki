@@ -1,6 +1,6 @@
 #### For quickly getting started, please see the [[Quick start guide|1. Quick start guide]]
 <br>
-#### For getting familiar with some examples, please see the following sections:
+#### For getting familiar with some examples, please see the following sections: <br>
 [[Prompt chain engineering|2. Prompt chain engineering]] <br>
 [[Prompted code generation|4. Prompted code generation]] <br>
 [[Fine tuning LLM|3. Fine tuning your LLM]]
