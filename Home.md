@@ -9,4 +9,4 @@
 [[Fine tuning LLM|3. Fine tuning your LLM]] <br>
 
 #### If you any questions or want to contribute, we welcome you to join our Discord server: <br>
-[![](https://dcbadge.vercel.app/api/server/QpquRMDq?compact=true&style=flat)](https://discord.gg/QpquRMDq)
+https://discord.gg/QpquRMDq
