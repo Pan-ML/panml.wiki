@@ -4,9 +4,9 @@ For quickly getting started, please refer to the:
 [Quick start guide](1. Quick start)
 
 For getting familiar with some examples, please check out the following:
-[Prompt chain engineering](2. Prompt chain engineering)
-[Prompted code generation](4. Prompted code generation)
+[Prompt chain engineering](2. Prompt chain engineering) <br>
+[Prompted code generation](4. Prompted code generation) <br>
 [Fine tuning LLM](2. Fine tuning your LLM)
 
-If you any questions or want to contribute, we welcome you to join our Discord server:
+If you any questions or want to contribute, we welcome you to join our Discord server: <br>
 [![](https://dcbadge.vercel.app/api/server/QpquRMDq?compact=true&style=flat)](https://discord.gg/QpquRMDq)
