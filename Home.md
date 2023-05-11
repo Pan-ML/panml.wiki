@@ -10,4 +10,4 @@
 <br>
 #### If you any questions or want to contribute, we welcome you to join our Discord server:
 
-Discord: https://discord.gg/QpquRMDq
+https://discord.gg/QpquRMDq
