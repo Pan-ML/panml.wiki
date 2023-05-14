@@ -6,6 +6,7 @@
 [[ -> Fine tuning LLM|3. Fine tuning your LLM]] <br>
 [[ -> Building a LLM application|6. Building a LLM application]] <br>
 [[ -> Prompted code generation|4. Prompted code generation]] <br>
+[[ -> Document search and retrieval|7. Retrieve similar documents using vector search]] <br>
 
 #### For information on the API documentation, please see the [[API documentation|0. API documentation]] 
 
