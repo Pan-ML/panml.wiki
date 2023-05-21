@@ -11,4 +11,4 @@
 #### For further information on this package, please refer to the [[API glossary|0. API glossary]] and [[API design approach|0. Design intent of PanML]] 
 
 #### If you any questions or want to contribute, we welcome you to join our Discord server:
-https://discord.gg/QpquRMDq
+https://discord.gg/cCsaqv9KFf
