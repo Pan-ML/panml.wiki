@@ -8,6 +8,7 @@
 [[ -> Prompted code generation|4. Prompted code generation]] <br>
 [[ -> Document search and retrieval|7. Retrieve similar documents using vector search]] <br>
 
+#### For information and resource links to training datasets, please see [training datasets](https://github.com/Pan-ML/panml/wiki/9.-Training-datasets).
 #### For further information on this package, please refer to the [[API glossary|0. API glossary]] and [[API design approach|0. Design intent of PanML]] 
 
 #### If you any questions or want to contribute, we welcome you to join our Discord server:
