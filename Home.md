@@ -6,7 +6,7 @@
 [[ -> Fine tuning LLM|3. Fine tuning your LLM]] <br>
 [[ -> Building a LLM application|6. Building a LLM application]] <br>
 [[ -> Prompted code generation|4. Prompted code generation]] <br>
-[[ -> Document search and retrieval|7. Retrieve similar documents using vector search]] <br>
+[[ -> Document question answering|7. Retrieve similar documents using vector search]] <br>
 
 #### For information and resource links to training datasets:
 [[ -> Training datasets|9. Training-datasets]]
